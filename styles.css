@@ -26,7 +26,7 @@ body > *{
     color: #e6e6e6;
     font-size: 30px;
     text-decoration: none;
-    font-weight: 700;
+    font-weight: 400;
     font-family: serif;
 }
 .dashboard i{
@@ -116,4 +116,89 @@ body > *{
     grid-column: 2/-1;
     grid-row: 2/-1;
     background-color: #e6e6e6;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(2, 1fr);
 }
+
+.projects{
+    background-color: inherit;
+    grid-column: 1/4;
+    grid-row: 1/-1;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    gap: 30px;
+    padding: 20px;
+
+    
+}
+.prj{
+    width: 42%;
+    height: 150px;
+    border-radius: 10px;
+    background-color: #fff;
+    padding: 10px;
+    border-left: 5px solid #eea113;
+}
+.prj h3{
+    font-size: 17px;
+}
+.prj p{
+    font-size: 15px;
+}
+.announcements{
+    background-color: inherit;
+    grid-column: 4/-1;
+}
+.ans{
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    width: 80%;
+    height: 80%;
+}
+.an{
+    border-bottom: 1px solid rgb(192, 186, 186);
+}
+.trending{
+    background-color: inherit;
+    grid-column: 4/-1;
+}
+
+.trd{
+        background-color: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+}
+.blog{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.txt{
+    display: flex;
+    flex-direction: column;
+    align-content: flex-start;
+}
+
+.txt h4{
+    margin: 0;
+    border: 0;
+}
+.pic img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+
